@@ -1,0 +1,214 @@
+/* Basic stylesheet for ShopZone E-Commerce Website */
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333333;
+}
+
+/* Header section */
+header {
+    background-color: #1e293b;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #334155;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 6px 10px;
+}
+
+nav a:hover {
+    background-color: #f97316;
+    border-radius: 4px;
+}
+
+/* Highlight current page link */
+nav a.active {
+    background-color: #f97316;
+    border-radius: 4px;
+}
+
+/* Main content area */
+.container {
+    width: 90%;
+    margin: 20px auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #dddddd;
+}
+
+/* Welcome banner on Home page */
+.banner {
+    background-color: #fff7ed;
+    border: 1px solid #fdba74;
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.banner h2 {
+    margin: 0 0 10px 0;
+    color: #c2410c;
+}
+
+.banner p {
+    margin: 0 0 15px 0;
+    font-size: 16px;
+}
+
+/* Section heading */
+.section-title {
+    text-align: center;
+    color: #1e293b;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* Product and Category tables */
+.product-table {
+    width: 100%;
+    border-collapse: separate;
+}
+
+.product-table td {
+    width: 33%;
+    vertical-align: top;
+    text-align: center;
+}
+
+/* Category table on Home page (2 columns) */
+.category-table {
+    width: 100%;
+    border-collapse: separate;
+}
+
+.category-table td {
+    width: 50%;
+    vertical-align: top;
+    text-align: center;
+}
+
+/* Product card box */
+.card {
+    border: 1px solid #cccccc;
+    background-color: #fafafa;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.card img {
+    width: 180px;
+    height: 180px;
+    border: 1px solid #e5e7eb;
+    background-color: #ffffff;
+    padding: 5px;
+}
+
+.card h3 {
+    margin: 12px 0 6px 0;
+    color: #1e293b;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555555;
+    margin: 5px 0;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #15803d;
+    margin: 10px 0;
+}
+
+/* Buttons */
+.btn-cart {
+    background-color: #f97316;
+    color: #ffffff;
+    border: none;
+    padding: 8px 14px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 4px;
+}
+
+.btn-cart:hover {
+    background-color: #ea580c;
+}
+
+.btn-buy {
+    background-color: #1e293b;
+    color: #ffffff;
+    border: none;
+    padding: 8px 14px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 4px;
+}
+
+.btn-buy:hover {
+    background-color: #0f172a;
+}
+
+/* Simple link button for category cards */
+.btn-link {
+    display: inline-block;
+    background-color: #1e293b;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+    margin-top: 8px;
+}
+
+.btn-link:hover {
+    background-color: #f97316;
+}
+
+/* Footer section */
+footer {
+    background-color: #1e293b;
+    color: #e2e8f0;
+    text-align: center;
+    padding: 15px;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 4px 0;
+}

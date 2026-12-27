@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#ffffff"/>
+  <!-- Racket 1 -->
+  <g transform="rotate(-22 145 150)">
+    <rect x="114" y="195" width="12" height="68" rx="4" fill="#1e293b"/>
+    <rect x="117" y="150" width="6" height="50" fill="#64748b"/>
+    <ellipse cx="120" cy="100" rx="34" ry="50" fill="none" stroke="#2563eb" stroke-width="7"/>
+    <path d="M96 72 L144 72 M90 88 L150 88 M88 104 L152 104 M92 120 L148 120 M100 135 L140 135" stroke="#cbd5e1" stroke-width="1.5"/>
+    <path d="M104 58 L104 142 M120 52 L120 148 M136 58 L136 142" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+  <!-- Racket 2 -->
+  <g transform="rotate(20 165 150)">
+    <rect x="174" y="195" width="12" height="68" rx="4" fill="#1e293b"/>
+    <rect x="177" y="150" width="6" height="50" fill="#64748b"/>
+    <ellipse cx="180" cy="100" rx="34" ry="50" fill="none" stroke="#0f172a" stroke-width="7"/>
+    <path d="M156 72 L204 72 M150 88 L210 88 M148 104 L212 104 M152 120 L208 120 M160 135 L200 135" stroke="#cbd5e1" stroke-width="1.5"/>
+    <path d="M164 58 L164 142 M180 52 L180 148 M196 58 L196 142" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+  <!-- Shuttlecock -->
+  <g transform="translate(150,210)">
+    <polygon points="0,12 -18,-20 18,-20" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+    <line x1="-10" y1="-20" x2="-4" y2="8" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="0" y1="-20" x2="0" y2="8" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="10" y1="-20" x2="4" y2="8" stroke="#cbd5e1" stroke-width="1.5"/>
+    <ellipse cx="0" cy="16" rx="10" ry="8" fill="#f97316"/>
+    <rect x="-10" y="9" width="20" height="5" fill="#1e293b"/>
+  </g>
+</svg>

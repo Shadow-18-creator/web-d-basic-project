@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#ffffff"/>
+  <ellipse cx="150" cy="212" rx="108" ry="12" fill="#e5e7eb"/>
+  <!-- Arms -->
+  <path d="M40 128 L88 100 L96 108 L46 138 Z" fill="#1f2937"/>
+  <path d="M260 128 L212 100 L204 108 L254 138 Z" fill="#1f2937"/>
+  <!-- Frame -->
+  <path d="M36 122 L134 122 Q150 134 166 122 L264 122 L260 144 Q252 192 204 192 Q166 192 158 148 Q150 140 142 148 Q134 192 96 192 Q48 192 40 144 Z" fill="#0f172a"/>
+  <!-- Left lens -->
+  <path d="M49 132 L134 132 Q130 183 96 183 Q58 183 49 132 Z" fill="#334155"/>
+  <path d="M62 138 L92 138 L70 172 L56 164 Z" fill="#94a3b8" opacity="0.35"/>
+  <!-- Right lens -->
+  <path d="M166 132 L251 132 Q242 183 204 183 Q170 183 166 132 Z" fill="#334155"/>
+  <path d="M178 138 L208 138 L186 172 L172 164 Z" fill="#94a3b8" opacity="0.35"/>
+  <!-- Silver rivets -->
+  <rect x="44" y="128" width="8" height="4" rx="1" fill="#e2e8f0"/>
+  <rect x="248" y="128" width="8" height="4" rx="1" fill="#e2e8f0"/>
+</svg>

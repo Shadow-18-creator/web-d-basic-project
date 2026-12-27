@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#ffffff"/>
+  <ellipse cx="150" cy="252" rx="78" ry="12" fill="#e5e7eb"/>
+  <!-- Top handle -->
+  <path d="M126 70 Q150 40 174 70" fill="none" stroke="#1e293b" stroke-width="10" stroke-linecap="round"/>
+  <!-- Side pockets -->
+  <rect x="72" y="152" width="20" height="76" rx="8" fill="#475569" stroke="#334155" stroke-width="2"/>
+  <rect x="208" y="152" width="20" height="76" rx="8" fill="#475569" stroke="#334155" stroke-width="2"/>
+  <!-- Main bag body -->
+  <path d="M84 128 Q84 68 150 68 Q216 68 216 128 L220 226 Q220 246 196 246 L104 246 Q80 246 80 226 Z" fill="#64748b" stroke="#334155" stroke-width="3"/>
+  <!-- Top zipper line -->
+  <path d="M98 112 Q150 96 202 112" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+  <!-- Front pocket -->
+  <rect x="104" y="158" width="92" height="70" rx="10" fill="#475569" stroke="#334155" stroke-width="2"/>
+  <line x1="112" y1="178" x2="188" y2="178" stroke="#1e293b" stroke-width="3"/>
+  <rect x="172" y="176" width="8" height="12" rx="2" fill="#f97316"/>
+  <!-- Brand patch -->
+  <rect x="132" y="128" width="36" height="14" rx="3" fill="#b45309"/>
+</svg>

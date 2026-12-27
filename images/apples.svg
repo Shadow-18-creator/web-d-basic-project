@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#ffffff"/>
+  <ellipse cx="150" cy="235" rx="95" ry="16" fill="#e5e7eb"/>
+  <!-- Back apple -->
+  <circle cx="150" cy="145" r="52" fill="#dc2626"/>
+  <ellipse cx="132" cy="128" rx="12" ry="20" fill="#ef4444" opacity="0.65" transform="rotate(-20 132 128)"/>
+  <path d="M150 95 Q152 72 162 66" stroke="#78350f" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M153 84 Q174 68 186 80 Q172 95 153 84 Z" fill="#16a34a"/>
+  <!-- Left apple -->
+  <circle cx="106" cy="186" r="46" fill="#b91c1c"/>
+  <ellipse cx="90" cy="170" rx="10" ry="17" fill="#ef4444" opacity="0.55" transform="rotate(-18 90 170)"/>
+  <path d="M106 142 Q104 125 96 120" stroke="#78350f" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Right apple -->
+  <circle cx="192" cy="188" r="45" fill="#ef4444"/>
+  <ellipse cx="176" cy="172" rx="10" ry="17" fill="#fca5a5" opacity="0.55" transform="rotate(-20 176 172)"/>
+  <path d="M192 145 Q196 128 205 123" stroke="#78350f" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M194 137 Q212 126 220 137 Q208 148 194 137 Z" fill="#15803d"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#ffffff"/>
+  <ellipse cx="150" cy="260" rx="68" ry="10" fill="#e5e7eb"/>
+  <!-- Blue Denim Jeans -->
+  <path d="M98 48 L202 48 L218 250 L166 250 L150 128 L134 250 L82 250 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Waistband -->
+  <rect x="97" y="48" width="106" height="18" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2"/>
+  <!-- Belt loops -->
+  <rect x="114" y="47" width="6" height="20" fill="#1e3a8a"/>
+  <rect x="147" y="47" width="6" height="20" fill="#1e3a8a"/>
+  <rect x="180" y="47" width="6" height="20" fill="#1e3a8a"/>
+  <!-- Button & fly -->
+  <circle cx="150" cy="57" r="4" fill="#d97706"/>
+  <line x1="150" y1="66" x2="150" y2="112" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4,2"/>
+  <!-- Pockets -->
+  <path d="M98 84 Q122 86 128 66" fill="none" stroke="#f59e0b" stroke-width="2"/>
+  <path d="M202 84 Q178 86 172 66" fill="none" stroke="#f59e0b" stroke-width="2"/>
+  <!-- Light denim fade -->
+  <ellipse cx="116" cy="175" rx="14" ry="42" fill="#60a5fa" opacity="0.28"/>
+  <ellipse cx="184" cy="175" rx="14" ry="42" fill="#60a5fa" opacity="0.28"/>
+</svg>

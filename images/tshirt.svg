@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#ffffff"/>
+  <ellipse cx="150" cy="252" rx="75" ry="12" fill="#e5e7eb"/>
+  <!-- Navy T-Shirt -->
+  <path d="M102 64 L54 96 L40 142 L78 156 L88 122 L88 242 L212 242 L212 122 L222 156 L260 142 L246 96 L198 64 Q150 96 102 64 Z" fill="#1e3a8a" stroke="#172554" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Collar -->
+  <path d="M102 64 Q150 100 198 64 Q150 76 102 64 Z" fill="#172554"/>
+  <!-- Subtle fold highlights -->
+  <path d="M106 112 L106 232" stroke="#2563eb" stroke-width="3" opacity="0.25"/>
+  <path d="M194 112 L194 232" stroke="#172554" stroke-width="3" opacity="0.35"/>
+</svg>
