@@ -1,4 +1,9 @@
-/* Basic stylesheet for ShopZone E-Commerce Website */
+/* Basic responsive stylesheet for ShopZone E-Commerce Website */
+
+/* Make width and padding easier to calculate on all screens */
+* {
+    box-sizing: border-box;
+}
 
 /* General page styling */
 body {
@@ -14,7 +19,7 @@ header {
     background-color: #1e293b;
     color: #ffffff;
     text-align: center;
-    padding: 20px;
+    padding: 20px 15px;
 }
 
 header h1 {
@@ -32,32 +37,33 @@ header p {
 nav {
     background-color: #334155;
     text-align: center;
-    padding: 12px;
+    padding: 10px 8px;
 }
 
 nav a {
+    display: inline-block;
     color: #ffffff;
     text-decoration: none;
-    margin: 0 15px;
+    margin: 4px 10px;
     font-size: 16px;
     font-weight: bold;
-    padding: 6px 10px;
+    padding: 8px 14px;
+    border-radius: 4px;
 }
 
 nav a:hover {
     background-color: #f97316;
-    border-radius: 4px;
 }
 
 /* Highlight current page link */
 nav a.active {
     background-color: #f97316;
-    border-radius: 4px;
 }
 
 /* Main content area */
 .container {
-    width: 90%;
+    width: 92%;
+    max-width: 1100px;
     margin: 20px auto;
     background-color: #ffffff;
     padding: 20px;
@@ -69,7 +75,7 @@ nav a.active {
     background-color: #fff7ed;
     border: 1px solid #fdba74;
     text-align: center;
-    padding: 25px;
+    padding: 25px 20px;
     margin-bottom: 25px;
 }
 
@@ -81,6 +87,7 @@ nav a.active {
 .banner p {
     margin: 0 0 15px 0;
     font-size: 16px;
+    line-height: 1.5;
 }
 
 /* Section heading */
@@ -95,24 +102,28 @@ nav a.active {
 .product-table {
     width: 100%;
     border-collapse: separate;
+    border-spacing: 15px;
 }
 
 .product-table td {
-    width: 33%;
+    width: 33.33%;
     vertical-align: top;
     text-align: center;
+    padding: 0;
 }
 
 /* Category table on Home page (2 columns) */
 .category-table {
     width: 100%;
     border-collapse: separate;
+    border-spacing: 15px;
 }
 
 .category-table td {
     width: 50%;
     vertical-align: top;
     text-align: center;
+    padding: 0;
 }
 
 /* Product card box */
@@ -121,11 +132,15 @@ nav a.active {
     background-color: #fafafa;
     padding: 15px;
     border-radius: 6px;
+    height: 100%;
 }
 
 .card img {
-    width: 180px;
-    height: 180px;
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
     border: 1px solid #e5e7eb;
     background-color: #ffffff;
     padding: 5px;
@@ -140,6 +155,7 @@ nav a.active {
     font-size: 14px;
     color: #555555;
     margin: 5px 0;
+    line-height: 1.4;
 }
 
 .price {
@@ -154,7 +170,7 @@ nav a.active {
     background-color: #f97316;
     color: #ffffff;
     border: none;
-    padding: 8px 14px;
+    padding: 9px 16px;
     font-size: 14px;
     font-weight: bold;
     border-radius: 4px;
@@ -170,7 +186,7 @@ nav a.active {
     background-color: #1e293b;
     color: #ffffff;
     border: none;
-    padding: 8px 14px;
+    padding: 9px 16px;
     font-size: 14px;
     font-weight: bold;
     border-radius: 4px;
@@ -188,7 +204,7 @@ nav a.active {
     background-color: #1e293b;
     color: #ffffff;
     text-decoration: none;
-    padding: 8px 16px;
+    padding: 9px 18px;
     font-size: 14px;
     font-weight: bold;
     border-radius: 4px;
@@ -204,11 +220,110 @@ footer {
     background-color: #1e293b;
     color: #e2e8f0;
     text-align: center;
-    padding: 15px;
+    padding: 15px 12px;
     margin-top: 25px;
     font-size: 14px;
 }
 
 footer p {
     margin: 4px 0;
+}
+
+/* Tablet screens (up to 900px wide) */
+@media (max-width: 900px) {
+    .container {
+        width: 95%;
+        padding: 16px;
+    }
+
+    .product-table,
+    .category-table {
+        border-spacing: 10px;
+    }
+
+    .product-table,
+    .product-table tbody,
+    .product-table tr {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    .product-table td {
+        display: inline-block;
+        width: 47%;
+        margin: 1%;
+        vertical-align: top;
+    }
+
+    nav a {
+        margin: 4px 6px;
+        padding: 7px 12px;
+        font-size: 15px;
+    }
+}
+
+/* Mobile phone screens (up to 600px wide) */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    header p {
+        font-size: 13px;
+    }
+
+    nav a {
+        margin: 3px 4px;
+        padding: 7px 10px;
+        font-size: 14px;
+    }
+
+    .container {
+        width: 96%;
+        margin: 12px auto;
+        padding: 12px;
+    }
+
+    .banner {
+        padding: 18px 14px;
+        margin-bottom: 18px;
+    }
+
+    .banner h2 {
+        font-size: 20px;
+    }
+
+    .banner p {
+        font-size: 14px;
+    }
+
+    .category-table,
+    .category-table tbody,
+    .category-table tr,
+    .category-table td,
+    .product-table,
+    .product-table tbody,
+    .product-table tr,
+    .product-table td {
+        display: block;
+        width: 100%;
+        margin: 0 0 12px 0;
+    }
+
+    .card {
+        padding: 14px;
+    }
+
+    .card img {
+        max-width: 160px;
+    }
+
+    .btn-cart,
+    .btn-buy {
+        width: 100%;
+        max-width: 240px;
+        margin: 5px auto;
+        display: block;
+    }
 }
